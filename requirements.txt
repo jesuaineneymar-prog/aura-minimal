@@ -1,7 +1,4 @@
-# Aura v3 - Mwangobrain Social Agent
 python-telegram-bot==21.7
 httpx==0.28.1
 python-dotenv==1.2.2
-instagrapi==2.18.16
 APScheduler==3.10.4
-selenium==4.23.0
